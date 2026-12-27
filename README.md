@@ -12,3 +12,5 @@ frame, no caption: the bread leans, therefore it baked.
 Run `python3 main.py` to copy the image to `/output/entry.png`
 (or pass an output directory as the first argument, or set
 `OUTPUT_DIR`).
+
+![make.fun](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-8cfae706.svg)
